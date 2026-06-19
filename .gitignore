@@ -1,0 +1,5 @@
+*.docx
+*.csv
+*.txt
+.DS_Store
+~$*
